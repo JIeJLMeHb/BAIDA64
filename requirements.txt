@@ -1,0 +1,9 @@
+customtkinter
+psutil
+pystray
+screeninfo
+wmi
+gputil
+pyautogui
+pyinstaller
+auto-py-to-exe
